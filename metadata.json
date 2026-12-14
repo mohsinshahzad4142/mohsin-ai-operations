@@ -1,0 +1,6 @@
+{
+  "name": "Mohsin AI Operations",
+  "description": "AI-powered B2B business automation platform for order processing, email/PDF extraction, inventory validation, workflows, and approvals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
